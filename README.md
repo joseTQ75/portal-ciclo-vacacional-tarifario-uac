@@ -38,6 +38,6 @@ GitHub Pages se actualiza en 1-2 minutos.
 | `index.html` | Toda la página (diseño, datos VRAC_DATA, asistente). |
 | `assets/fonts.css` | Fuentes Inter / Plus Jakarta Sans (Google Fonts). |
 | `assets/all.min.css` | Iconos Font Awesome. |
-| `assets/logo-uac-blanco.png` | Logo UAC (encabezado y pie). |
+| `assets/logo-uandina-icono.svg` | Cóndor UAC blanco (encabezado, pie, asistente e icono de pestaña). |
 | `assets/banner-uac.webp` | Banner institucional. |
 | `assets/uac-frontis.jpg` | Foto principal del campus. |
